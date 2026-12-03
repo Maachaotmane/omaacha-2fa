@@ -8,8 +8,8 @@
   <a href="https://packagist.org/packages/omaacha/2fa"><img src="https://img.shields.io/packagist/v/omaacha/2fa.svg?style=for-the-badge&logo=packagist" alt="Latest Stable Version"></a>
   <a href="https://packagist.org/packages/omaacha/2fa"><img src="https://img.shields.io/packagist/dt/omaacha/2fa.svg?style=for-the-badge&logo=packagist" alt="Total Downloads"></a>
   <a href="https://github.com/omaacha/2fa/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg?style=for-the-badge" alt="License"></a>
-  <a href="https://php.net"><img src="https://img.shields.io/badge/PHP-8.1%20|%208.2%20|%208.3-777BB4.svg?style=for-the-badge&logo=php" alt="PHP Version"></a>
-  <a href="https://laravel.com"><img src="https://img.shields.io/badge/Laravel-10.x%20|%2011.x-FF2D20.svg?style=for-the-badge&logo=laravel" alt="Laravel Version"></a>
+  <a href="https://php.net"><img src="https://img.shields.io/badge/PHP-8.3%20|%208.4%20|%208.5%20|%208.6-777BB4.svg?style=for-the-badge&logo=php" alt="PHP Version"></a>
+  <a href="https://laravel.com"><img src="https://img.shields.io/badge/Laravel-10.x%20|%2011.x%20|%2012.x%20|%2013.x-FF2D20.svg?style=for-the-badge&logo=laravel" alt="Laravel Version"></a>
 </p>
 
 <p align="center">
@@ -60,8 +60,8 @@
 
 | Dependency | Supported Versions |
 | :--- | :--- |
-| **PHP** | `^8.1`, `^8.2`, `^8.3` |
-| **Laravel Framework** | `^10.0`, `^11.0` |
+| **PHP** | `^8.3`, `^8.4`, `^8.5`, `^8.6` |
+| **Laravel Framework** | `^10.0`, `^11.0`, `^12.0`, `^13.0` |
 
 ---
 

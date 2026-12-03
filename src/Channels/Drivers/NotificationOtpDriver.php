@@ -12,7 +12,7 @@ class NotificationOtpDriver implements OtpChannelDriver
     public function send(TwoFactorAuthenticatable $user, string $code, int $ttlMinutes): bool
     {
         $notificationClass = config('two-factor.notification_class');
-        if (!class_exists($notificationClass)) {
+        if (!is_string($notificationClass) || !class_exists($notificationClass)) {
             return false;
         }
 
